@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>search replace</title>
+</head>
+<body>
+    <h2>js str methods</h2>
+<P>Search a string for "doing", display the position of the match and replace the word "how are" with "how are you" and
+display</P>
+<p id="searchre"></p>
+<p id="replacere"></p>
+<p id="strre"></p>
+
+<script>
+    var str = "hi how are doing for the day";
+    var searchpos=str.search("doing");
+    var txt = str.replace("how are", "how are you");
+    var x = 70;
+    var y = 49;
+    document.getElementById("searchre").innerHTML=searchpos;
+    document.getElementById("replacere").innerHTML = txt;
+    document.getElementById("strre").innerHTML = String(x)+String(y)
+</script>
+
+</body>
+</html>
